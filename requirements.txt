@@ -1,0 +1,14 @@
+numpy
+scipy
+matplotlib
+pandas
+numba
+scikit-image
+scikit-learn
+imageio
+SimpleITK
+clifford
+pyganja
+nibabel
+panda3d
+PyQt5
